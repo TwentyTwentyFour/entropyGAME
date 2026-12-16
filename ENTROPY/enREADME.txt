@@ -1,3 +1,6 @@
+IMPORTANT!!!!!
+when you update backup your files called Save[number] in main game directory (wherever you placed it\ENTROPY) AND (!!!!!) LoreData file located in wherever you placed it\ENTROPY\Data Directory
+
 F1 - options
 F5, F6, alt+enter - fullscreen
 F12 sends you to main menu
