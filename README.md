@@ -30,7 +30,7 @@ A: Download the archive, unpack it in a folder of your choosing, run .EXE file.
 Q: I have old savefiles for this game, can I use them?
 A: Due to new savedata managment features, using old savefiles is not recommended.
 
-Q: Is this game canon?**
+Q: Is this game canon?
 A: *LISA.ENTROPY.RPG* is the first and only fangame to have taken a direct attack from the legal owners of the LISA IP (seriously, they rewrote their Terms of Service on November 3rd just because of us, classy!). By internet law, that makes us the one and only fully canon LISA fangame.
 
 Q: What events of LISA Painful/Joyful are canon to LISA.ENTROPY.RPG?
